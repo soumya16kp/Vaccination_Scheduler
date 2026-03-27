@@ -1,0 +1,7 @@
+node_modules/
+dist/
+vax_database.db*
+*.pdf
+.temp/
+.DS_Store
+*.log
